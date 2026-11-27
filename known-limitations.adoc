@@ -19,3 +19,10 @@ Les limitations connues identifient les plates-formes, les appareils ou les fonc
 == Autorisations de l'opérateur requises
 
 NetApp Workload Factory pour EDA nécessite des autorisations d'opérateur pour fonctionner correctement.
+
+
+
+[[latency-breakdown-for-dp-volumes]]
+== Répartition de la latence pour les volumes DP
+
+La répartition des composants dans l’analyse de latence de base n’est pas disponible pour les volumes de protection des données (DP).
