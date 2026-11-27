@@ -7,7 +7,7 @@ summary: 'NetApp propose une assistance pour Workload Factory et ses services cl
 = Obtenez de l'aide concernant Workload Factory pour l'EDA.
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -81,7 +81,7 @@ Les pièces jointes sont limitées à 25 Mo par fichier. Les extensions de fichi
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-create-case.png["Capture d'écran du formulaire Créer un cas qui vous permet de créer un cas auprès du support NetApp ."]
+image:screenshot-create-case.png["Capture d'écran du formulaire Créer un cas qui vous permet de créer un cas auprès du support NetApp ."]
 
 
 
@@ -141,19 +141,19 @@ La page *Gestion des cas* affiche les cas ouverts liés au compte NSS associé �
 ** Sous *Cas de l'organisation*, sélectionnez *Afficher* pour afficher tous les cas associés à votre entreprise.
 ** Modifiez la plage de dates en choisissant une plage de dates exacte ou en choisissant une période différente.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-date-range.png["Une capture d'écran de l'option au-dessus du tableau sur la page Gestion des cas qui vous permet de choisir une plage de dates exacte ou les 7 derniers jours, 30 derniers jours ou 3 derniers mois."]
+image:screenshot-case-management-date-range.png["Une capture d'écran de l'option au-dessus du tableau sur la page Gestion des cas qui vous permet de choisir une plage de dates exacte ou les 7 derniers jours, 30 derniers jours ou 3 derniers mois."]
 
 ** Filtrer le contenu des colonnes.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-filter.png["Une capture d'écran de l'option de filtre dans la colonne Statut qui vous permet de filtrer les cas correspondant à un statut spécifique tel qu'Actif ou Fermé."]
+image:screenshot-case-management-filter.png["Une capture d'écran de l'option de filtre dans la colonne Statut qui vous permet de filtrer les cas correspondant à un statut spécifique tel qu'Actif ou Fermé."]
 
-** Modifiez les colonnes qui apparaissent dans le tableau en sélectionnantimage:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/icon-table-columns.png["L'icône plus qui apparaît dans le tableau"] et ensuite choisir les colonnes que vous souhaitez afficher.
+** Modifiez les colonnes affichées dans le tableau en sélectionnant image:icon-table-columns.png["L'icône plus qui apparaît dans le tableau"] puis en choisissant les colonnes que vous souhaitez afficher.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-columns.png["Une capture d'écran qui montre les colonnes que vous pouvez afficher dans le tableau."]
+image:screenshot-case-management-columns.png["Une capture d'écran qui montre les colonnes que vous pouvez afficher dans le tableau."]
 
 
 
-. Gérer un dossier existant en sélectionnantimage:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/icon-table-action.png["Une icône avec trois points qui apparaît dans la dernière colonne du tableau"] et en sélectionnant l’une des options disponibles :
+. Gérez un dossier existant en sélectionnant image:icon-table-action.png["Une icône avec trois points qui apparaît dans la dernière colonne du tableau"] l'une des options disponibles :
 +
 ** *Voir le cas* : Afficher tous les détails sur un cas spécifique.
 ** *Mettre à jour les notes du cas* : fournissez des détails supplémentaires sur votre problème ou sélectionnez *Télécharger des fichiers* pour joindre jusqu'à un maximum de cinq fichiers.
@@ -164,6 +164,6 @@ Les pièces jointes sont limitées à 25 Mo par fichier. Les extensions de fichi
 
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-case-management-actions.png["Une capture d'écran qui montre les actions que vous pouvez entreprendre après avoir sélectionné le menu dans la dernière colonne du tableau."]
+image:screenshot-case-management-actions.png["Une capture d'écran qui montre les actions que vous pouvez entreprendre après avoir sélectionné le menu dans la dernière colonne du tableau."]
 
 

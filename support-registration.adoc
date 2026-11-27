@@ -7,7 +7,7 @@ summary: 'Avant de pouvoir ouvrir un ticket d"assistance auprès du support tech
 = Inscrivez-vous pour obtenir de l'assistance pour Workload Factory pour EDA
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -55,7 +55,7 @@ Sélectionner cette option ouvre la NetApp Console dans un nouvel onglet du navi
 La page *Ressources* devrait indiquer que votre compte est enregistré pour bénéficier d'une assistance.
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-support-registration.png["Une capture d'écran montrant un numéro de série de compte, une case à cocher verte et le texte « Inscrit pour l'assistance »."]
+image:screenshot-support-registration.png["Une capture d'écran montrant un numéro de série de compte, une case à cocher verte et le texte « Inscrit pour l'assistance »."]
 
 +
 Notez que les autres utilisateurs de la NetApp Console ne verront pas ce même statut d'enregistrement du support s'ils n'ont pas associé un compte de site de support NetApp à leur identifiant de connexion à la NetApp Console . Toutefois, cela ne signifie pas que votre compte NetApp n'est pas enregistré pour l'assistance. Dès lors qu'un utilisateur du compte a suivi ces étapes, votre compte est enregistré.
@@ -93,7 +93,7 @@ Sélectionner cette option ouvre la NetApp Console dans un nouvel onglet du navi
 
 . Trouvez le numéro de série de votre identifiant de compte sur la page Ressources d'assistance.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-serial-number.png["Une capture d'écran du menu Aide où Support est la première option répertoriée"]
+image:screenshot-serial-number.png["Une capture d'écran du menu Aide où Support est la première option répertoriée"]
 
 . Accéder à https://register.netapp.com["Site d'inscription au support de NetApp"^] et sélectionnez *Je ne suis pas un client NetApp enregistré*.
 . Remplissez les champs obligatoires (ceux avec des astérisques rouges).
